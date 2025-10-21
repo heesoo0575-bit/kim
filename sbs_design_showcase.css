@@ -1,0 +1,753 @@
+/* SBS 홈페이지 디자인 분석 스타일시트 */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Noto Sans KR', sans-serif;
+    line-height: 1.6;
+    color: #2C3E50;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background: white;
+    box-shadow: 0 0 30px rgba(0,0,0,0.1);
+    min-height: 100vh;
+}
+
+/* 헤더 스타일 */
+.header {
+    background: linear-gradient(135deg, #FF6B00 0%, #FF8E53 100%);
+    color: white;
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.header-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-section {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.sbs-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-circle {
+    width: 40px;
+    height: 40px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+.logo-circle::after {
+    content: '';
+    width: 20px;
+    height: 20px;
+    background: #FF6B00;
+    border-radius: 50%;
+}
+
+.logo-text {
+    font-size: 2rem;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.brand-tagline {
+    font-size: 0.9rem;
+    opacity: 0.9;
+    font-weight: 300;
+}
+
+.main-nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.main-nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 10px 15px;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+}
+
+.main-nav a:hover {
+    background: rgba(255,255,255,0.2);
+    transform: translateY(-2px);
+}
+
+/* 메인 콘텐츠 */
+.main-content {
+    padding: 40px 20px;
+}
+
+.brand-analysis h1 {
+    font-size: 2.5rem;
+    font-weight: 900;
+    text-align: center;
+    margin-bottom: 10px;
+    background: linear-gradient(135deg, #FF6B00, #00B4DB);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.subtitle {
+    text-align: center;
+    font-size: 1.2rem;
+    color: #666;
+    margin-bottom: 50px;
+}
+
+/* 컬러 팔레트 */
+.color-palette {
+    margin-bottom: 60px;
+    padding: 30px;
+    background: #f8f9fa;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.color-palette h2 {
+    font-size: 1.8rem;
+    margin-bottom: 30px;
+    color: #2C3E50;
+}
+
+.color-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.color-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.color-item:hover {
+    transform: translateY(-5px);
+}
+
+.color-swatch {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+
+.sbs-orange { background: #FF6B00; }
+.sbs-blue { background: #00B4DB; }
+.sbs-white { background: #FFFFFF; border: 2px solid #ddd; }
+.sbs-dark { background: #2C3E50; }
+
+.color-info h3 {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.color-info p {
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: #666;
+    margin-bottom: 5px;
+}
+
+.color-info span {
+    font-size: 0.9rem;
+    color: #999;
+}
+
+/* 로고 분석 */
+.logo-analysis {
+    margin-bottom: 60px;
+    padding: 30px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 20px;
+    color: white;
+}
+
+.logo-analysis h2 {
+    font-size: 1.8rem;
+    margin-bottom: 30px;
+}
+
+.logo-showcase {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.logo-variations {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+
+.logo-item {
+    text-align: center;
+}
+
+.logo-item .logo-circle {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 10px;
+}
+
+.logo-item .logo-circle.orange { background: #FF6B00; }
+.logo-item .logo-circle.blue { background: #00B4DB; }
+.logo-item .logo-circle.white { background: white; }
+
+.logo-specs h3 {
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+}
+
+.logo-specs ul {
+    list-style: none;
+}
+
+.logo-specs li {
+    padding: 8px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+
+.logo-specs li:last-child {
+    border-bottom: none;
+}
+
+/* 디자인 시스템 */
+.design-system {
+    margin-bottom: 60px;
+    padding: 30px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.design-system h2 {
+    font-size: 1.8rem;
+    margin-bottom: 30px;
+    color: #2C3E50;
+}
+
+.system-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.system-item {
+    text-align: center;
+    padding: 30px 20px;
+    background: #f8f9fa;
+    border-radius: 15px;
+    transition: transform 0.3s ease;
+}
+
+.system-item:hover {
+    transform: translateY(-5px);
+    background: linear-gradient(135deg, #FF6B00, #FF8E53);
+    color: white;
+}
+
+.system-icon {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    color: #FF6B00;
+}
+
+.system-item:hover .system-icon {
+    color: white;
+}
+
+.system-item h3 {
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+}
+
+/* 30주년 브랜딩 */
+.anniversary-branding {
+    margin-bottom: 60px;
+    padding: 30px;
+    background: linear-gradient(135deg, #FF6B00, #FF8E53);
+    border-radius: 20px;
+    color: white;
+}
+
+.anniversary-branding h2 {
+    font-size: 1.8rem;
+    margin-bottom: 30px;
+}
+
+.anniversary-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.concept h3 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    font-style: italic;
+}
+
+.concept p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+.awards h3 {
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+}
+
+.award-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+    background: rgba(255,255,255,0.2);
+    border-radius: 10px;
+}
+
+.award-item i {
+    font-size: 1.5rem;
+    color: #FFD700;
+}
+
+/* 채널별 디자인 */
+.channel-designs {
+    margin-bottom: 60px;
+    padding: 30px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.channel-designs h2 {
+    font-size: 1.8rem;
+    margin-bottom: 30px;
+    color: #2C3E50;
+}
+
+.channel-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.channel-item {
+    text-align: center;
+    padding: 30px 20px;
+    border-radius: 15px;
+    transition: transform 0.3s ease;
+}
+
+.channel-item:hover {
+    transform: translateY(-5px);
+}
+
+.sbs-main { background: linear-gradient(135deg, #FF6B00, #FF8E53); color: white; }
+.sbs-m { background: linear-gradient(135deg, #00B4DB, #4FC3F7); color: white; }
+.sbs-fun { background: linear-gradient(135deg, #E91E63, #F06292); color: white; }
+.sbs-sports { background: linear-gradient(135deg, #4CAF50, #81C784); color: white; }
+
+.channel-logo {
+    font-size: 2rem;
+    font-weight: 900;
+    margin-bottom: 15px;
+}
+
+.channel-item h3 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+/* UI 컴포넌트 */
+.ui-components {
+    margin-bottom: 60px;
+    padding: 30px;
+    background: #f8f9fa;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.ui-components h2 {
+    font-size: 1.8rem;
+    margin-bottom: 30px;
+    color: #2C3E50;
+}
+
+.components-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.component-item {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.component-item h3 {
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+    color: #2C3E50;
+}
+
+/* 버튼 스타일 */
+.button-showcase {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn-primary, .btn-secondary, .btn-outline {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 25px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background: #FF6B00;
+    color: white;
+}
+
+.btn-primary:hover {
+    background: #E55A00;
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    background: #00B4DB;
+    color: white;
+}
+
+.btn-secondary:hover {
+    background: #0099C7;
+    transform: translateY(-2px);
+}
+
+.btn-outline {
+    background: transparent;
+    color: #FF6B00;
+    border: 2px solid #FF6B00;
+}
+
+.btn-outline:hover {
+    background: #FF6B00;
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* 카드 스타일 */
+.news-card {
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.news-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.card-image {
+    height: 120px;
+    background: linear-gradient(135deg, #FF6B00, #FF8E53);
+}
+
+.card-content {
+    padding: 15px;
+}
+
+.card-content h4 {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+    color: #2C3E50;
+}
+
+.card-content p {
+    color: #666;
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+}
+
+.card-time {
+    font-size: 0.8rem;
+    color: #999;
+}
+
+/* 네비게이션 스타일 */
+.sample-nav {
+    display: flex;
+    gap: 10px;
+}
+
+.nav-item {
+    padding: 10px 20px;
+    text-decoration: none;
+    color: #666;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+}
+
+.nav-item:hover, .nav-item.active {
+    background: #FF6B00;
+    color: white;
+}
+
+/* 반응형 디자인 */
+.responsive-design {
+    margin-bottom: 60px;
+    padding: 30px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.responsive-design h2 {
+    font-size: 1.8rem;
+    margin-bottom: 30px;
+    color: #2C3E50;
+}
+
+.device-showcase {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.device {
+    text-align: center;
+}
+
+.device-screen {
+    width: 200px;
+    height: 150px;
+    background: #333;
+    border-radius: 15px;
+    padding: 10px;
+    margin-bottom: 15px;
+    position: relative;
+}
+
+.desktop .device-screen {
+    width: 300px;
+    height: 200px;
+}
+
+.tablet .device-screen {
+    width: 250px;
+    height: 180px;
+}
+
+.mobile .device-screen {
+    width: 120px;
+    height: 200px;
+}
+
+.screen-content {
+    width: 100%;
+    height: 100%;
+    background: white;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+.header-bar {
+    height: 20px;
+    background: #FF6B00;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+.content-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5px;
+    height: calc(100% - 35px);
+}
+
+.grid-item {
+    background: #f0f0f0;
+    border-radius: 4px;
+}
+
+.content-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    height: calc(100% - 35px);
+}
+
+.stack-item {
+    background: #f0f0f0;
+    border-radius: 4px;
+    flex: 1;
+}
+
+.content-single {
+    height: calc(100% - 35px);
+}
+
+.single-item {
+    background: #f0f0f0;
+    border-radius: 4px;
+    height: 100%;
+}
+
+.device span {
+    font-size: 0.9rem;
+    color: #666;
+    font-weight: 500;
+}
+
+/* 푸터 */
+.footer {
+    background: #2C3E50;
+    color: white;
+    padding: 30px 20px;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-logo .sbs-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.footer-logo .logo-circle {
+    width: 30px;
+    height: 30px;
+}
+
+.footer-logo .logo-text {
+    font-size: 1.5rem;
+}
+
+.footer-info p {
+    text-align: right;
+    font-size: 0.9rem;
+    opacity: 0.8;
+    margin-bottom: 5px;
+}
+
+/* 반응형 디자인 */
+@media (max-width: 768px) {
+    .header-content {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .main-nav ul {
+        gap: 15px;
+    }
+    
+    .brand-analysis h1 {
+        font-size: 2rem;
+    }
+    
+    .logo-showcase {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .anniversary-content {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .device-showcase {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .footer-content {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+    
+    .footer-info p {
+        text-align: center;
+    }
+}
+
+/* 애니메이션 */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.brand-analysis > * {
+    animation: fadeInUp 0.6s ease-out;
+}
+
+.brand-analysis > *:nth-child(1) { animation-delay: 0.1s; }
+.brand-analysis > *:nth-child(2) { animation-delay: 0.2s; }
+.brand-analysis > *:nth-child(3) { animation-delay: 0.3s; }
+.brand-analysis > *:nth-child(4) { animation-delay: 0.4s; }
+.brand-analysis > *:nth-child(5) { animation-delay: 0.5s; }
+.brand-analysis > *:nth-child(6) { animation-delay: 0.6s; }
+.brand-analysis > *:nth-child(7) { animation-delay: 0.7s; }

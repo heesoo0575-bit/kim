@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>귀여운 강아지</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- 메인 카드 -->
+        <div class="cat-card">
+            <!-- 카드 헤더 -->
+            <div class="card-header">
+                <h2 class="card-title">🐶 귀여운 강아지</h2>
+                <div class="card-subtitle">Virtual Pet</div>
+            </div>
+            
+            <!-- 카드 내용 -->
+            <div class="card-content">
+                <div class="cat-container">
+                    <div class="cat">
+                        <!-- 강아지 머리 -->
+                        <div class="cat-head">
+                            <!-- 귀 (강아지는 처진 귀) -->
+                            <div class="ear left-ear"></div>
+                            <div class="ear right-ear"></div>
+                            <!-- 귀 안쪽 -->
+                            <div class="ear-inner left-ear-inner"></div>
+                            <div class="ear-inner right-ear-inner"></div>
+                            
+                            <!-- 눈 -->
+                            <div class="eye left-eye">
+                                <div class="pupil"></div>
+                                <div class="eye-shine"></div>
+                            </div>
+                            <div class="eye right-eye">
+                                <div class="pupil"></div>
+                                <div class="eye-shine"></div>
+                            </div>
+                            
+                            <!-- 코 (강아지는 큰 코) -->
+                            <div class="nose"></div>
+                            
+                            <!-- 입 (강아지는 웃는 입) -->
+                            <div class="mouth">
+                                <div class="mouth-line left-line"></div>
+                                <div class="mouth-line right-line"></div>
+                            </div>
+                            
+                            <!-- 혀 -->
+                            <div class="tongue"></div>
+                            
+                            <!-- 반점 -->
+                            <div class="spot spot1"></div>
+                            <div class="spot spot2"></div>
+                        </div>
+                        
+                        <!-- 강아지 몸 -->
+                        <div class="cat-body">
+                            <!-- 발 -->
+                            <div class="paw left-paw"></div>
+                            <div class="paw right-paw"></div>
+                        </div>
+                        
+                        <!-- 꼬리 (강아지는 더 짧고 통통한 꼬리) -->
+                        <div class="tail"></div>
+                    </div>
+                    
+                    <!-- 고양이 옆 움직이는 버튼들 -->
+                    <div class="floating-buttons">
+                        <button class="floating-btn heart-btn" id="love-btn">
+                            <span class="btn-icon">💕</span>
+                            <span class="btn-text">사랑해</span>
+                        </button>
+                        <button class="floating-btn star-btn" id="magic-btn">
+                            <span class="btn-icon">✨</span>
+                            <span class="btn-text">마법</span>
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- 상태 표시 -->
+                <div class="status">
+                    <div class="mood">😊 행복한 강아지</div>
+                    <div class="hunger">🦴 배고픔: <span id="hunger-level">50</span>%</div>
+                    <div class="energy">⚡ 에너지: <span id="energy-level">80</span>%</div>
+                </div>
+            </div>
+            
+            <!-- 카드 푸터 -->
+            <div class="card-footer">
+                <!-- 인터랙션 버튼들 -->
+                <div class="controls">
+                    <button id="pet-btn">쓰다듬기</button>
+                    <button id="feed-btn">먹이주기</button>
+                    <button id="play-btn">놀아주기</button>
+                    <button id="dance-btn">💃 춤추기</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

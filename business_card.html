@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>김희수 SBS 차장 명함</title>
+    <link rel="stylesheet" href="business_card.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="card-container">
+        <!-- 명함 앞면 -->
+        <div class="business-card front">
+            <div class="card-header">
+                <div class="sbs-logo">
+                    <div class="logo-circle">
+                        <span class="logo-text">SBS</span>
+                    </div>
+                </div>
+                <div class="company-info">
+                    <h1 class="company-name">SBS</h1>
+                    <p class="company-subtitle">서울방송</p>
+                </div>
+            </div>
+            
+            <div class="card-content">
+                <div class="personal-info">
+                    <h2 class="name">김희수</h2>
+                    <p class="name-eng">Kim Hee Soo</p>
+                    <h3 class="position">차장</h3>
+                    <p class="department">[소속 부서를 정확히 기입해 주세요]</p>
+                </div>
+                
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <span class="contact-icon">📱</span>
+                        <span class="contact-text">010-XXXX-XXXX</span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">✉️</span>
+                        <span class="contact-text">example@sbs.co.kr</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="card-footer">
+                <div class="address">
+                    <p>서울특별시 양천구 목동서로 161</p>
+                    <p>(SBS 목동사옥)</p>
+                </div>
+                <div class="website">www.sbs.co.kr</div>
+            </div>
+        </div>
+        
+        <!-- 명함 뒷면 -->
+        <div class="business-card back">
+            <div class="back-content">
+                <div class="sbs-logo-large">
+                    <div class="logo-circle-large">
+                        <span class="logo-text-large">SBS</span>
+                    </div>
+                </div>
+                <div class="back-text">
+                    <h3>서울방송</h3>
+                    <p>Seoul Broadcasting System</p>
+                    <div class="slogan">
+                        <p>"더 나은 세상을 만드는</p>
+                        <p>방송의 힘"</p>
+                    </div>
+                </div>
+                <div class="qr-placeholder">
+                    <div class="qr-code">
+                        <div class="qr-pattern"></div>
+                        <p>QR Code</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- 명함 미리보기 컨트롤 -->
+    <div class="controls">
+        <button id="flip-btn">뒷면 보기</button>
+        <button id="print-btn">인쇄하기</button>
+    </div>
+    
+    <script src="business_card.js"></script>
+</body>
+</html>
